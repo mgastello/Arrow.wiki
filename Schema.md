@@ -33,7 +33,6 @@
 |`name`|string|not null|
 |`price`|decimal|not null|
 |`description`|text|not null|
-|`price`|decimal|not null|
 
 ## `favorites`
 |**column name**|**data type**|**details**|
