@@ -6,7 +6,7 @@
 * `DELETE /api/session` - User logout
 
 ### `products`
-* `GET /api/products - All products
+* `GET /api/products` - All products
 * `GET /api/products/:id` - Page designated to a product
 
 ### `cart`
