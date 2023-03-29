@@ -47,7 +47,10 @@
 |**column name**|**data type**|**details**|
 |---|---|---|
 |`id`|bigint|not null, primary key|
-|`product_id`|references|not null|
+|`product_id`|references|not null, foreign key|
+|`author_id`|references|not null, foreign key|
 |`title`|string|not null|
 |`body`|text|not null|
 |`rating`|integer|not null|
+* index on `product_id foreign_key: true`
+* index on `author_id foreign_key: true`
