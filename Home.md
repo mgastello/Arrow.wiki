@@ -6,4 +6,4 @@ Welcome to the Arrow wiki!
 [Schema](https://github.com/mgastello/Arrow/wiki/Schema)\
 [Sample State](https://github.com/mgastello/Arrow/wiki/Sample-State)\
 [Backend Routes](https://github.com/mgastello/Arrow/wiki/Backend-Routes)\
-[Frontend Routes]
+[Frontend Routes](https://github.com/mgastello/Arrow/wiki/Frontend-Routes)
