@@ -4,4 +4,6 @@ Welcome to the Arrow wiki!
 
 [Features List](https://github.com/mgastello/Arrow/wiki/Features-List)\
 [Schema](https://github.com/mgastello/Arrow/wiki/Schema)\
-[Sample State](https://github.com/mgastello/Arrow/wiki/Sample-State)
+[Sample State](https://github.com/mgastello/Arrow/wiki/Sample-State)\
+[Backend Routes](https://github.com/mgastello/Arrow/wiki/Backend-Routes)\
+[Frontend Routes]
