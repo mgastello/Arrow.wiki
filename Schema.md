@@ -42,3 +42,11 @@
 |`product_id`|references|not null, foreign key|
 * index on `user_id foreign_key: true`
 * index on `product_id foreign_key: true`
+
+## `reviews`
+|**column name**|**data type**|**details**|
+|---|---|---|
+|`id`|bigint|not null, primary key|
+|`title`|string|not null|
+|`body`|text|not null|
+|`rating`|integer|not null|
