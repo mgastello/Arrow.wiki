@@ -47,6 +47,7 @@
 |**column name**|**data type**|**details**|
 |---|---|---|
 |`id`|bigint|not null, primary key|
+|`product_id`|references|not null|
 |`title`|string|not null|
 |`body`|text|not null|
 |`rating`|integer|not null|
