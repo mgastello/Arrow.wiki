@@ -8,9 +8,10 @@
   + `SignUpForm`
 + `/products`
   + `ProductsIndex`
-    + `ProductsShow`
+    + `ProductsIndexItem`
 + `/products/:productId`
   + `ProductShow`
+    + `Reviews`
 + `/cart`
   + `CartItemsIndex`
-    + `CartItemsShow`
+    + `CartItem`
