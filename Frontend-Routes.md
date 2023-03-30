@@ -1,17 +1,16 @@
 ## Frontend Routes
 
 + `/`
-  + `Splash`
+  + `Home`
 + `/login`
   + `LoginForm`
 + `/signup`
   + `SignUpForm`
 + `/products`
-  + `ProductIndex`
-    + `ProductIndexItem`
-+ `/products/productId`
-  + `ProductIndexItem`
-+ `/products/productId/reviews`
-  + `ReviewsIndex`
-+ `/cart_items`
+  + `ProductsIndex`
+    + `ProductsShow`
++ `/products/:productId`
+  + `ProductShow`
++ `/cart`
   + `CartItemsIndex`
+    + `CartItemsShow`
