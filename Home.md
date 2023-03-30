@@ -1,4 +1,4 @@
-Welcome to the Arrow wiki!
+Welcome to the Arrow wiki!\
 Visit Arrow [here!]\
 
 # Arrow Design Documents
