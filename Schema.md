@@ -14,43 +14,58 @@
 |`updated_at`|datetime|not null|
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* `has_one cart`
+* `has_many cart_items`
 * `has_many favorites`
+* `has_many reviews`
 
-## `carts`
+## `cart_items`
 |**column name**|**data type**|**details**|
 |---|---|---|
 |`id`|bigint|not null, primary key|
-|`user_id`|references|not null, foreign key|
+|`user_id`|bigint|not null, foreign key|
+|`quantity`|integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-* index on `user_id foreign_key: true`
+* `user_id references users`
+* index on `user_id`
+* `belongs_to user`
 
 ## `products`
 |**column name**|**data type**|**details**|
 |---|---|---|
 |`id`|bigint|not null, primary key|
 |`name`|string|not null|
-|`price`|decimal|not null|
+|`price`|float|not null|
 |`description`|text|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 ## `favorites`
 |**column name**|**data type**|**details**|
 |---|---|---|
 |`id`|bigint|not null, primary key|
-|`user_id`|references|not null, foreign key|
-|`product_id`|references|not null, foreign key|
-* index on `user_id foreign_key: true`
-* index on `product_id foreign_key: true`
+|`user_id`|bigint|not null, foreign key|
+|`product_id`|bigint|not null, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `user_id references users`
+* `product_id references products`
+* index on `[:product_id, :user_id], unique: true`
+* `belongs_to user`
 
 ## `reviews`
 |**column name**|**data type**|**details**|
 |---|---|---|
 |`id`|bigint|not null, primary key|
-|`product_id`|references|not null, foreign key|
-|`author_id`|references|not null, foreign key|
+|`product_id`|bigint|not null, foreign key|
+|`author_id`|bigint|not null, foreign key|
 |`title`|string|not null|
 |`body`|text|not null|
 |`rating`|integer|not null|
-* index on `product_id foreign_key: true`
-* index on `author_id foreign_key: true`
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `author_id references users`
+* `product_id references products`
+* index on `author_id`
+* index on `product_id`
+* `belongs_to user`
