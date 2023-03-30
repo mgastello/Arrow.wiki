@@ -23,11 +23,14 @@
 |---|---|---|
 |`id`|bigint|not null, primary key|
 |`user_id`|bigint|not null, foreign key|
+|`product_id`|bigint|not null, foreign key|
 |`quantity`|integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `user_id references users`
+* `product_id references products`
 * index on `user_id`
+* index on `product_id`
 * `belongs_to user`
 
 ## `products`
