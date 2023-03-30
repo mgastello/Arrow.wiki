@@ -1,3 +1,9 @@
+## HTML
+
+* `GET /` - `StaticPagesController#FrontendIndex`
+
+## API Endpoints
+
 ### `users`
 * `POST /api/users` - User sign up
 
@@ -6,13 +12,13 @@
 * `DELETE /api/session` - User logout
 
 ### `products`
-* `GET /api/products` - All products
-* `GET /api/products/:id` - Page designated to a product
+* `GET /api/products` - Returns all products
+* `GET /api/products/:id` - Returns a single product
 
-### `cart`
-* `GET /api/cart` - Show all items in cart
-* `POST /api/cart` - Add an item to cart
-* `DELETE /api/cart` - Remove an item from cart
+### `cart_items`
+* `GET /api/cart_items` - Returns all items in cart
+* `POST /api/cart_items` - Add an item to cart
+* `DELETE /api/cart_items` - Remove an item from cart
 
 ### `reviews`
-* `POST /api/products/:id/reviews` - Create a product review
+* `POST /api/products/:product_id/reviews` - Create a product review
