@@ -1,5 +1,5 @@
 Welcome to the Arrow wiki!\
-Visit Arrow [here!]\
+Visit Arrow [here!](https://github.com/mgastello/Arrow/wiki)\
 
 # Arrow Design Documents
 
