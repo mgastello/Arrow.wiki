@@ -40,7 +40,6 @@
 |`name`|string|not null, indexed, unique|
 |`price`|float|not null|
 |`description`|text|not null|
-|`image`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * index on `name, unique: true`
