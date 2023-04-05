@@ -37,11 +37,14 @@
 |**column name**|**data type**|**details**|
 |---|---|---|
 |`id`|bigint|not null, primary key|
-|`name`|string|not null|
+|`name`|string|not null, indexed, unique|
 |`price`|float|not null|
 |`description`|text|not null|
+|`image`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
+* index on `name, unique: true`
+* `has_many reviews`
 
 ## `favorites`
 |**column name**|**data type**|**details**|
