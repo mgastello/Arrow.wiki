@@ -30,7 +30,7 @@
       },
       2: {
         id: 2,
-        name: "Samsung 65\" Smart 4K Crystal HDR UHD TV TU7000 Series",
+        name: 'Samsung 65" Smart 4K Crystal HDR UHD TV TU7000 Series',
         price: 649.99,
         description: "This smart TV unlocks hidden..."
       },
@@ -47,7 +47,7 @@
         author_id: 4,
         product_id: 11,
         title: "I love this product",
-        body: "this product is amazing"
+        body: "this product is amazing",
         rating: 5
       },
       2: {
