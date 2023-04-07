@@ -38,6 +38,7 @@
 |---|---|---|
 |`id`|bigint|not null, primary key|
 |`name`|string|not null, indexed, unique|
+|`brand`|string|not null|
 |`price`|float|not null|
 |`description`|text|not null|
 |`created_at`|datetime|not null|
