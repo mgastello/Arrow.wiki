@@ -58,7 +58,7 @@
         author_id: 7,
         product_id: 17,
         title: "Worst product ever!",
-        body: "this product sucks!!!"
+        body: "this product sucks!!!",
         rating: 1
       }
     },
